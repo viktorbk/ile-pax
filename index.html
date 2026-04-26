@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pickup Sign</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="display-page" id="displayPage" aria-label="Passenger pickup sign">
+        <div class="screen-frame">
+          <button class="settings-button" id="openSettings" type="button" aria-label="Open settings" title="Settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19.4 13.5c.1-.5.1-1 .1-1.5s0-1-.1-1.5l2-1.5-2-3.4-2.4 1a7.5 7.5 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.6A7.5 7.5 0 0 0 7 6.6l-2.4-1-2 3.4 2 1.5c-.1.5-.1 1-.1 1.5s0 1 .1 1.5l-2 1.5 2 3.4 2.4-1a7.5 7.5 0 0 0 2.6 1.5l.4 2.6h4l.4-2.6a7.5 7.5 0 0 0 2.6-1.5l2.4 1 2-3.4-2-1.5ZM12 15.5A3.5 3.5 0 1 1 12 8a3.5 3.5 0 0 1 0 7.5Z"></path>
+            </svg>
+          </button>
+          <div class="accent-band accent-band-top"></div>
+          <div class="accent-band accent-band-bottom"></div>
+          <div class="name-display" id="nameDisplay" aria-live="polite"></div>
+          <div class="logo-display" id="logoDisplay" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="settings-page" id="settingsPage" aria-label="Settings" hidden>
+        <button class="close-button" id="closeSettings" type="button" aria-label="Back to sign" title="Back to sign">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 11H7.8l5-5L11.4 4.6 4 12l7.4 7.4 1.4-1.4-5-5H19v-2Z"></path>
+          </svg>
+        </button>
+
+        <div class="settings-shell">
+          <div class="settings-heading">
+            <p>Pickup Sign</p>
+            <h1>Settings</h1>
+          </div>
+
+          <form class="settings-form" id="settingsForm">
+            <div class="line-fields" aria-label="Passenger name lines">
+              <label class="field">
+                <span>Line 1</span>
+                <input class="line-input" name="passengerLine1" type="text" autocomplete="name" placeholder="Halldór">
+              </label>
+              <label class="field">
+                <span>Line 2</span>
+                <input class="line-input" name="passengerLine2" type="text" placeholder="Jón">
+              </label>
+              <label class="field">
+                <span>Line 3</span>
+                <input class="line-input" name="passengerLine3" type="text" placeholder="Jóhannesson">
+              </label>
+              <label class="field">
+                <span>Line 4</span>
+                <input class="line-input" name="passengerLine4" type="text">
+              </label>
+              <label class="field">
+                <span>Line 5</span>
+                <input class="line-input" name="passengerLine5" type="text">
+              </label>
+            </div>
+
+            <div class="logo-picker" role="group" aria-label="Choose logo">
+              <label class="logo-option">
+                <input type="checkbox" name="logoChoice" value="logo1">
+                <span class="logo-swatch" data-logo="logo1"></span>
+                <span class="logo-label">ILE logo</span>
+              </label>
+              <label class="logo-option">
+                <input type="checkbox" name="logoChoice" value="logo2">
+                <span class="logo-swatch" data-logo="logo2"></span>
+                <span class="logo-label">Edition logo</span>
+              </label>
+              <label class="logo-option">
+                <input type="checkbox" name="logoChoice" value="logo3">
+                <span class="logo-swatch" data-logo="logo3"></span>
+                <span class="logo-label">Logo 3</span>
+              </label>
+              <label class="logo-option">
+                <input type="checkbox" name="logoChoice" value="logo4">
+                <span class="logo-swatch" data-logo="logo4"></span>
+                <span class="logo-label">Logo 4</span>
+              </label>
+              <label class="logo-option">
+                <input type="checkbox" name="logoChoice" value="logo5">
+                <span class="logo-swatch" data-logo="logo5"></span>
+                <span class="logo-label">Logo 5</span>
+              </label>
+            </div>
+
+            <button class="primary-button" type="submit">Show passenger sign</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
